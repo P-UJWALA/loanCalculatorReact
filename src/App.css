@@ -1,0 +1,141 @@
+.page1{
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  flex-direction: column;
+  padding-top: 150px;
+  padding-left: 150px;
+  padding-right: 150px;
+  gap: 10px;
+  background-image: linear-gradient(to right, #F37E21  , #CC4A23 );
+
+  /* background-image: url(https://www.icicibank.com/content/dam/icicibank/india/managed-assets/revamp-pages/pl-emi-all-customers/images/vector.webp); */
+}
+
+.container{
+  padding: 20px;
+  width: 80%;
+  border: 1px solid white;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: row;
+}
+
+h1{
+  color: white;
+  font-size: 2.5rem;
+}
+
+.page1 p{
+  color: white;
+  text-align: center;
+}
+
+.box1{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 50%;
+}
+
+.box2{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 50%;
+  /* border: 2px solid red; */
+}
+
+.box2-box{
+  display: flex;
+  flex-direction: row;
+  /* border: 1px solid red; */
+  border-radius: 10px;
+  /* height: 150px; */
+  padding: 30px;
+  background-color: #FEF6F0;
+  gap: 10px;
+}
+
+.box2-box div{
+  padding: 10px;
+  color: black;
+}
+
+.box2-box div h2{
+  font-size: small;
+}
+
+.box2-box div h1{
+  font-size: 3rem ;
+  color: black;
+}
+.slider{
+  width: 400px;
+
+}
+
+.slider-labels{
+  display: flex;
+  gap: 270px;
+}
+
+.slider-labels span{
+  font-size: 0.9rem;
+}
+
+.slider-value{
+  padding: 10px;
+  width: 120px;
+  font-size: 1.2rem ;
+  border-radius: 10px;
+  background-color: rgba(169, 169, 169, 0.195);
+}
+
+#loan-slider{
+  display: flex;
+  gap: 260px;
+}
+
+#interest-slider{
+  display: flex;
+  gap: 315px;
+}
+
+
+#disclaimer{
+  padding-top: 20px;
+  color: black;
+  font-size: 0.8rem;
+}
+
+label{
+  font-weight: bolder;
+}
+
+.loanAmount ,.loanDuration , .interestRate{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.box2 button{
+  padding: 20px;
+  width: 250px;
+  font-size: 1rem;
+  color: white;
+  background-color: #F37E21;
+  border-radius: 50px;
+  border: 1px solid  #F37E21;
+}
+
+.box2 button:hover{
+  background-color: white;
+  color: #F37E21;
+  transition: all 0.5s ease-in-out;
+}
